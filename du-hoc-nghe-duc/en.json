@@ -1,0 +1,149 @@
+{
+    "site": {
+        "name": "NgheDuc",
+        "tagline": "Smart German Vocational Training"
+    },
+    "nav": {
+        "home": "Home",
+        "careers": "Careers",
+        "process": "Process",
+        "cost": "Cost",
+        "blog": "Blog",
+        "contact": "Contact",
+        "admin": "Admin",
+        "student": "Student Portal",
+        "employer": "Employers",
+        "community": "Community"
+    },
+    "common": {
+        "register": "Register for Consultation",
+        "learnMore": "Learn More",
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "save": "Save",
+        "delete": "Delete",
+        "edit": "Edit",
+        "view": "View",
+        "close": "Close",
+        "search": "Search",
+        "filter": "Filter",
+        "all": "All",
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "confirm": "Confirm",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous"
+    },
+    "hero": {
+        "title": "Open the Door to Your Future in Germany",
+        "subtitle": "Official German vocational training program - Free tuition, salary 25-45M VND/month, settlement opportunity.",
+        "cta": "Register Free"
+    },
+    "features": {
+        "freeEducation": "Free Tuition",
+        "salary": "Earn Salary",
+        "visa": "Visa Support",
+        "settlement": "Settlement Path"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "markAllRead": "Mark all as read",
+        "noNotifications": "No new notifications",
+        "viewAll": "View all notifications"
+    },
+    "chatbot": {
+        "title": "NgheDuc AI Assistant",
+        "online": "Online 24/7",
+        "voiceEnabled": "Voice enabled",
+        "placeholder": "Type or speak your question...",
+        "listening": "Listening...",
+        "welcome": "Hello! 👋 I'm NgheDuc's AI assistant."
+    },
+    "careers": {
+        "title": "Hot Careers in Germany",
+        "nursing": "Nursing",
+        "hotel": "Hotel",
+        "mechanic": "Mechanics",
+        "electronics": "Electronics",
+        "it": "Information Technology",
+        "chef": "Chef"
+    },
+    "quiz": {
+        "title": "Career Orientation Quiz",
+        "start": "Start Quiz",
+        "result": "Result",
+        "yourCareer": "Your recommended career",
+        "retake": "Retake",
+        "question": "Question"
+    },
+    "germanTutor": {
+        "title": "Practice German with AI",
+        "selectScenario": "Select Scenario",
+        "vocabulary": "Vocabulary",
+        "grammar": "Grammar",
+        "correction": "Correction",
+        "translation": "Translation"
+    },
+    "admin": {
+        "dashboard": "Dashboard",
+        "leads": "Leads",
+        "email": "Email Automation",
+        "documents": "Documents",
+        "analytics": "Analytics",
+        "templates": "Templates",
+        "payments": "Payments",
+        "totalLeads": "Total Leads",
+        "newToday": "New Today",
+        "hotLeads": "Hot Leads",
+        "conversionRate": "Conversion Rate"
+    },
+    "student": {
+        "portal": "Student Portal",
+        "timeline": "Timeline",
+        "documents": "My Documents",
+        "finance": "Finance",
+        "progress": "Progress",
+        "uploadDoc": "Upload Document"
+    },
+    "employer": {
+        "portal": "Employer Portal",
+        "jobs": "Jobs",
+        "candidates": "Candidates",
+        "interviews": "Interviews",
+        "postJob": "Post a Job",
+        "matchScore": "Match Score"
+    },
+    "community": {
+        "title": "NgheDuc Community",
+        "newPost": "New Post",
+        "categories": "Categories",
+        "replies": "Replies",
+        "views": "Views"
+    },
+    "footer": {
+        "about": "About Us",
+        "contact": "Contact",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "copyright": "© 2026 NgheDuc. All rights reserved."
+    },
+    "stages": {
+        "new": "New",
+        "contacted": "Contacted",
+        "qualified": "Qualified",
+        "proposal": "Proposal",
+        "won": "Won",
+        "lost": "Lost"
+    },
+    "sources": {
+        "website_form": "Website Form",
+        "chatbot": "AI Chatbot",
+        "facebook": "Facebook",
+        "zalo": "Zalo",
+        "referral": "Referral",
+        "phone": "Phone",
+        "other": "Other"
+    }
+}

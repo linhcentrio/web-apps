@@ -1,0 +1,149 @@
+{
+    "site": {
+        "name": "NgheDuc",
+        "tagline": "Du học nghề Đức thông minh"
+    },
+    "nav": {
+        "home": "Trang chủ",
+        "careers": "Ngành nghề",
+        "process": "Lộ trình",
+        "cost": "Chi phí",
+        "blog": "Blog",
+        "contact": "Liên hệ",
+        "admin": "Admin",
+        "student": "Student Portal",
+        "employer": "Nhà tuyển dụng",
+        "community": "Cộng đồng"
+    },
+    "common": {
+        "register": "Đăng ký tư vấn",
+        "learnMore": "Tìm hiểu thêm",
+        "submit": "Gửi",
+        "cancel": "Hủy",
+        "save": "Lưu",
+        "delete": "Xóa",
+        "edit": "Sửa",
+        "view": "Xem",
+        "close": "Đóng",
+        "search": "Tìm kiếm",
+        "filter": "Lọc",
+        "all": "Tất cả",
+        "loading": "Đang tải...",
+        "error": "Có lỗi xảy ra",
+        "success": "Thành công",
+        "confirm": "Xác nhận",
+        "back": "Quay lại",
+        "next": "Tiếp theo",
+        "previous": "Trước đó"
+    },
+    "hero": {
+        "title": "Mở cánh cửa tương lai tại Đức",
+        "subtitle": "Chương trình du học nghề Đức chính thống - Học phí 0đ, lương 25-45 triệu/tháng, cơ hội định cư.",
+        "cta": "Đăng ký miễn phí"
+    },
+    "features": {
+        "freeEducation": "Học phí 0đ",
+        "salary": "Có lương",
+        "visa": "Hỗ trợ visa",
+        "settlement": "Cơ hội định cư"
+    },
+    "notifications": {
+        "title": "Thông báo",
+        "markAllRead": "Đánh dấu tất cả đã đọc",
+        "noNotifications": "Không có thông báo mới",
+        "viewAll": "Xem tất cả thông báo"
+    },
+    "chatbot": {
+        "title": "AI Trợ lý NgheDuc",
+        "online": "Online 24/7",
+        "voiceEnabled": "Voice enabled",
+        "placeholder": "Nhập hoặc nói câu hỏi...",
+        "listening": "Đang nghe...",
+        "welcome": "Xin chào! 👋 Tôi là trợ lý AI của NgheDuc."
+    },
+    "careers": {
+        "title": "Ngành nghề hot tại Đức",
+        "nursing": "Điều dưỡng",
+        "hotel": "Khách sạn",
+        "mechanic": "Cơ khí",
+        "electronics": "Điện tử",
+        "it": "Công nghệ thông tin",
+        "chef": "Đầu bếp"
+    },
+    "quiz": {
+        "title": "Bài test định hướng nghề nghiệp",
+        "start": "Bắt đầu quiz",
+        "result": "Kết quả",
+        "yourCareer": "Ngành nghề phù hợp với bạn",
+        "retake": "Làm lại",
+        "question": "Câu hỏi"
+    },
+    "germanTutor": {
+        "title": "Luyện tiếng Đức với AI",
+        "selectScenario": "Chọn tình huống",
+        "vocabulary": "Từ vựng",
+        "grammar": "Ngữ pháp",
+        "correction": "Sửa lỗi",
+        "translation": "Dịch"
+    },
+    "admin": {
+        "dashboard": "Bảng điều khiển",
+        "leads": "Leads",
+        "email": "Email Automation",
+        "documents": "Tài liệu",
+        "analytics": "Thống kê",
+        "templates": "Mẫu văn bản",
+        "payments": "Thanh toán",
+        "totalLeads": "Tổng leads",
+        "newToday": "Mới hôm nay",
+        "hotLeads": "Leads tiềm năng",
+        "conversionRate": "Tỷ lệ chuyển đổi"
+    },
+    "student": {
+        "portal": "Student Portal",
+        "timeline": "Lộ trình",
+        "documents": "Tài liệu của tôi",
+        "finance": "Tài chính",
+        "progress": "Tiến độ",
+        "uploadDoc": "Upload tài liệu"
+    },
+    "employer": {
+        "portal": "Cổng nhà tuyển dụng",
+        "jobs": "Việc làm",
+        "candidates": "Ứng viên",
+        "interviews": "Phỏng vấn",
+        "postJob": "Đăng tin tuyển dụng",
+        "matchScore": "Điểm phù hợp"
+    },
+    "community": {
+        "title": "Cộng đồng NgheDuc",
+        "newPost": "Đăng bài mới",
+        "categories": "Chuyên mục",
+        "replies": "Bình luận",
+        "views": "Lượt xem"
+    },
+    "footer": {
+        "about": "Về chúng tôi",
+        "contact": "Liên hệ",
+        "privacy": "Chính sách bảo mật",
+        "terms": "Điều khoản sử dụng",
+        "copyright": "© 2026 NgheDuc. All rights reserved."
+    },
+    "stages": {
+        "new": "Mới",
+        "contacted": "Đã liên hệ",
+        "qualified": "Đủ điều kiện",
+        "proposal": "Gửi báo giá",
+        "won": "Thành công",
+        "lost": "Thất bại"
+    },
+    "sources": {
+        "website_form": "Form website",
+        "chatbot": "Chatbot AI",
+        "facebook": "Facebook",
+        "zalo": "Zalo",
+        "referral": "Giới thiệu",
+        "phone": "Điện thoại",
+        "other": "Khác"
+    }
+}

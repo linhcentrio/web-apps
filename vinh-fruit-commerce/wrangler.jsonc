@@ -1,0 +1,23 @@
+// Wrangler configuration for Vinh Fruit Commerce (Astro + Cloudflare Pages)
+{
+  "name": "vinh-fruit-commerce",
+  "compatibility_date": "2025-06-02",
+  "pages_build_output_dir": "dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vinh-fruit-commerce-db",
+      "database_id": "750d3ca3-5036-4b3c-a8b5-ab30ba1034dc"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "RATE_LIMIT_KV",
+      "id": "PLACEHOLDER_KV_NAMESPACE_ID"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "production",
+    "APP_NAME": "Vinh Fruit Commerce"
+  }
+}

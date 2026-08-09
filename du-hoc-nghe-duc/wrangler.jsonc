@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "du-hoc-nghe-duc",
+  "compatibility_date": "2026-01-14",
+  "pages_build_output_dir": "./dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "du-hoc-nghe-duc-db",
+      "database_id": "67b5780f-399e-404a-ae55-60b3e3b58061"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DOCUMENTS_BUCKET",
+      "bucket_name": "du-hoc-nghe-duc-documents"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "production",
+    "ALLOW_DEMO_AUTH": "false"
+  }
+}
